@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GuestBookLibrary/GuestBookLibrary.csproj" />
+  <Project Path="GuestBookWithLibrary/GuestBookWithLibrary.csproj" />
+</Solution>
